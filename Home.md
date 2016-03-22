@@ -17,3 +17,11 @@ In the Dependencies Analysis window, the user can configure the confidence thres
 Using a medal-based algorithm, TIPMerge generates a ranked list of developers. For each developer (and each file), it lists the number of gold, silver, and bronze medals. It also shows the branch in which the change was made:
 
 ![](http://uploaddeimagens.com.br/images/000/588/815/full/tip-rank.png?1458666367)
+
+## General Analysis
+
+![](http://uploaddeimagens.com.br/images/000/588/894/full/general2.png?1458670457)
+
+![](http://uploaddeimagens.com.br/images/000/588/889/full/general.png?1458670415)
+
+![](http://uploaddeimagens.com.br/images/000/588/892/full/general1.png?1458670443)
