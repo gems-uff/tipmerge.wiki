@@ -12,4 +12,4 @@
 
 ## Ranking
 
-![](http://uploaddeimagens.com.br/images/000/588/804/full/Picture_6.png?1458665355)
+![](http://uploaddeimagens.com.br/images/000/588/815/full/tip-rank.png?1458666367)
