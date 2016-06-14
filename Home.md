@@ -18,10 +18,3 @@ Using a medal-based algorithm, TIPMerge generates a ranked list of developers. F
 
 ![](http://uploaddeimagens.com.br/images/000/588/815/full/tip-rank.png?1458666367)
 
-## General Analysis
-
-![](http://uploaddeimagens.com.br/images/000/588/894/full/general2.png?1458670457)
-
-![](http://uploaddeimagens.com.br/images/000/588/889/full/general.png?1458670415)
-
-![](http://uploaddeimagens.com.br/images/000/588/892/full/general1.png?1458670443)
