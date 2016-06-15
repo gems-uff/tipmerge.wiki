@@ -1,5 +1,5 @@
 ## TIPMerge Main Window
-TIPMerge is a novel tool that recommends developers who are best suited to perform merges, by taking into consideration developers’ past experience in the project, their changes in the branches, and dependencies among modified files in the branches. TIPMerge is implemented in Java and is able to analyze projects versioned on Git, independently of their programming language.
+
 
 ![](http://uploaddeimagens.com.br/images/000/588/784/full/tip-initial_v2.png?1458664326)
 
