@@ -1,4 +1,4 @@
-The TIPMerge Virtual Machine is available.
+A TIPMerge Virtual Machine is available.
 
 A Linux Virtual Machine (ubuntu) was created using VirtualBox.
 A VirtualBox appliance is [here](https://dl.dropboxusercontent.com/u/7056650/TIPMergeVM.ova). 
