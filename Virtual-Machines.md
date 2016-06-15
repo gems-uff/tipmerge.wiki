@@ -1,1 +1,1 @@
-bla bla bla
+The VM is available in: 
