@@ -1,15 +1,12 @@
 Welcome to the TIPMerge Wiki and Documentation.
 
-# Papers
-
-[FSE Paper](https://www.dropbox.com/s/aav9rtnofyxuqaw/FSE-TIPMerge.pdf?dl=0)
-Costa, C., Figueiredo, J., Murta, L. and Sarma, A. 2016. TIPMerge: Recommending Experts for Integrating Changes across Branches. ACM SIGSOFT Int’l Symp. Foundations of Software Eng. (FSE) (Seattle, WA, USA, 2016). To appear.
+# [Papers](https://github.com/gems-uff/tipmerge/wiki/Papers)
 
 
-# Videos
+# [Videos](https://github.com/gems-uff/tipmerge/wiki/Videos)
 
 
-# Virtual Machines
+# [Virtual Machines](https://github.com/gems-uff/tipmerge/wiki/Virtual-Machines)
 
 
-# User Interface
+# [User Interface](https://github.com/gems-uff/tipmerge/wiki/TIPMerge-UI)
