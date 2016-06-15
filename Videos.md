@@ -1,1 +1,1 @@
-bla bla bla
+Please check TIPMerge in action in the following videos:
