@@ -18,7 +18,7 @@ Please check TIPMerge in action in the following videos:
 
 ####Ranking
 
-[![TIPMerge Ranking]( https://img.youtube.com/vi/feS_1-zCw9I/0.jpg )](https://https://youtu.be/feS_1-zCw9I)
+[![TIPMerge Ranking]( https://img.youtube.com/vi/feS_1-zCw9I/0.jpg )](https://youtu.be/feS_1-zCw9I)
 
 
 
