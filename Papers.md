@@ -1,7 +1,15 @@
-[FSE Paper](https://www.dropbox.com/s/aav9rtnofyxuqaw/FSE-TIPMerge.pdf?dl=1)
+[FSE Paper](https://github.com/gems-uff/tipmerge/blob/master/papers/FSE_Costa_et_al_2016.pdf)
 
 Costa, C., Figueiredo, J., Murta, L. and Sarma, A. 2016. TIPMerge: Recommending Experts for Integrating Changes across Branches. ACM SIGSOFT Int’l Symp. Foundations of Software Eng. (FSE) (Seattle, WA, USA, 2016). To appear.
 
-[SEKE Paper](https://www.dropbox.com/s/omlt80cxm0lnw2v/SEKE-Costa_et_al_2014.pdf?dl=1)
+[IJSEKE Paper](https://github.com/gems-uff/tipmerge/blob/master/papers/IJSEKE_Costa_et_al_2014.pdf)
+
+Costa, C., Figueiredo, J.J.C., Ghiotto, G. and Murta, L. 2014. Characterizing the Problem of Developers’ Assign-ment for Merging Branches. International Journal of Soft-ware Engineering and Knowledge Engineering (IJSEKE). 24, 10 (Dec. 2014), 1489–1508.
+
+[SEKE Paper](https://github.com/gems-uff/tipmerge/blob/master/papers/SEKE_Costa_et_al_2014.pdf)
 
 Costa, C., Figueirêdo, J.J.C. and Murta, L. 2014. Collaborative Merge in Distributed Software Development: Who Should Participate? The International Conference on Software Engineering and Knowledge Engineering (SEKE) (Vancouver, Canada, 2014), 268–273.
+
+[ICGSE Paper](https://github.com/gems-uff/tipmerge/blob/master/papers/ICGSE_Costa_Murta_2013.pdf)
+
+C. Costa and L. Murta, “Version Control in Distributed Software Development: A Systematic Mapping Study,” in 2013 IEEE 8th International Conference on Global Software Engineering (ICGSE), 2013, pp. 90–99. 
