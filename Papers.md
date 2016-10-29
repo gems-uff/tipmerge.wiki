@@ -6,7 +6,7 @@ Costa, C., Figueiredo, J., Murta, L. and Sarma, A. 2016. TIPMerge: Recommending 
 
 Costa, C., Figueiredo, J., Murta, L. and Sarma, A. 2016. TIPMerge: Recommending Developers for Merging Branches. ACM SIGSOFT Int’l Symp. Foundations of Software Eng. (FSE). Demo Paper. (Seattle, WA, USA, 2016). (accepted, in press)
 
-[FSE Student Reserach Competition Paper](https://github.com/gems-uff/tipmerge/blob/master/papers/FSE_Costa_2016_src_preprint.pdf) 
+[FSE Student Research Competition Paper](https://github.com/gems-uff/tipmerge/blob/master/papers/FSE_Costa_2016_src_preprint.pdf) 
 
 Costa, C. 2016. Identifying Participants for Collaborative Merge. ACM SIGSOFT Int’l Symp. Foundations of Software Eng. (FSE). Student Research Competition. (Seattle, WA, USA, 2016). (accepted, in press)
 
