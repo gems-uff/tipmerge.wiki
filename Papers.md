@@ -1,3 +1,7 @@
+[TSE Research Paper](https://ieeexplore.ieee.org/document/8716294)
+
+Costa, C., Figueiredo, J., Pimentel, J. F., Murta, L. and Sarma, A. 2016. Recommending Participants for Collaborative Merge Sessions. IEEE TRANSACTIONS ON SOFTWARE ENGINEERING (TSE) (V.45, 2019).
+
 [FSE Research Paper](https://github.com/gems-uff/tipmerge/blob/master/papers/FSE_Costa_et_al_2016_preprint.pdf)
 
 Costa, C., Figueiredo, J., Murta, L. and Sarma, A. 2016. TIPMerge: Recommending Experts for Integrating Changes across Branches. ACM SIGSOFT Int’l Symp. Foundations of Software Eng. (FSE) (Seattle, WA, USA, 2016).
