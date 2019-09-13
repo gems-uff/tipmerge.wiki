@@ -6,7 +6,7 @@ Costa, C., Figueiredo, J., Pimentel, J. F., Murta, L. and Sarma, A. 2016. Recomm
 
 Costa, C., Figueiredo, J., Murta, L. and Sarma, A. 2016. TIPMerge: Recommending Experts for Integrating Changes across Branches. ACM SIGSOFT Int’l Symp. Foundations of Software Eng. (FSE) (Seattle, WA, USA, 2016).
 
-[FSE Demo Paper] (https://github.com/gems-uff/tipmerge/blob/master/papers/FSE_Costa_et_al_2016_demo_preprint.pdf)
+[FSE Demo Paper](https://github.com/gems-uff/tipmerge/blob/master/papers/FSE_Costa_et_al_2016_demo_preprint.pdf)
 
 Costa, C., Figueiredo, J., Murta, L. and Sarma, A. 2016. TIPMerge: Recommending Developers for Merging Branches. ACM SIGSOFT Int’l Symp. Foundations of Software Eng. (FSE). Demo Paper. (Seattle, WA, USA, 2016).
 
